@@ -1,3 +1,5 @@
-# Defect-Localization-in-Screw-Components-using-Unsupervised-Computer-Vision
+# Statistical-Analysis-of-Aerofoil-Self-Noise-Experimental-Dataset
 
-In this project I have Developed a convolutional autoencoder in PyTorch to detect manufacturing defects in MVTec AD screw images. Also Achieved defect localization using pixel-wise reconstruction error heatmaps, enabling visual explainability. Implemented: data prep, training, testing, and evaluation (classification report, confusion matrix).
+• Analyzed 1500+ data points from an Aerofoil sound pressure measurement experiment.
+• Fitted Multi-Linear Regression, Polynomial Regression and ANN, achieving R2 score of 0.72.
+• Performed ANOVA, t-test and residual analysis of MLR model using Excel.
